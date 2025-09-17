@@ -39,7 +39,7 @@ fun MineralScreen() {
             .padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("Geology App", style = MaterialTheme.typography.headlineMedium, fontSize = 24.sp)
+        Text("Snus Brothers", style = MaterialTheme.typography.headlineMedium, fontSize = 24.sp)
         //Using Theme function in theme.kt
 
         Spacer(modifier = Modifier.height(16.dp)) //Space padding
